@@ -82,6 +82,6 @@ Example:
 
 **Janavi Singh**
 Final-year B.Tech CSE | Data Analytics & Visualization
-GitHub: \[your-link] | LinkedIn: \[your-link]
+GitHub: \https://github.com/JanaviSingh | LinkedIn: \https://www.linkedin.com/in/janavi-singh/
 
 
